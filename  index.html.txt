@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html-tag">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة فجر عمان للتجارة والمقاولات | FAJAR OMAN CO.</title>
+    <!-- تضمين مكتبة Tailwind CSS للمظهر المتجاوب والاحترافي -->
+    <script src="https://tailwindcss.com"></script>
+    <!-- تضمين أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- القائمة العلوية (Navbar) المتجاوبة تماماً مع الهاتف -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- الشعار والاسم -->
+            <div class="flex items-center space-x-reverse space-x-2">
+                <i class="fas fa-bolt text-yellow-500 text-2xl md:text-3xl animate-pulse"></i>
+                <div class="flex flex-col">
+                    <span id="nav-title" class="text-lg md:text-xl font-black text-slate-900 leading-tight">شركة فجر عمان</span>
+                    <span class="text-[10px] md:text-xs text-gray-500 tracking-wider font-semibold">FAJAR OMAN COMPANY</span>
+                </div>
+            </div>
+            
+            <!-- القائمة لمتصفحي الكمبيوتر -->
+            <nav class="hidden lg:flex space-x-reverse space-x-6 font-medium text-sm">
+                <a href="#home" id="lnk-home" class="text-blue-600 hover:text-blue-800">الرئيسية</a>
+                <a href="#about" id="lnk-about" class="text-gray-600 hover:text-blue-600">من نحن ورؤيتنا</a>
+                <a href="#services" id="lnk-services" class="text-gray-600 hover:text-blue-600">خدماتنا</a>
+                <a href="#portfolio" id="lnk-portfolio" class="text-gray-600 hover:text-blue-600">أعمالنا</a>
+                <a href="#contact" id="lnk-contact" class="text-gray-600 hover:text-blue-600">تواصل معنا</a>
+            </nav>
+
+            <!-- زر تبديل اللغة + زر القائمة للهاتف -->
+            <div class="flex items-center gap-3">
+                <button onclick="toggleLanguage()" class="bg-slate-100 hover:bg-slate-200 text-blue-900 font-bold px-3 py-1.5 rounded-lg text-xs md:text-sm border border-slate-200 transition">
+                    <i class="fas fa-globe ml-1 mr-1"></i> <span id="lang-btn-text">English</span>
+                </button>
+                <a href="https://wa.me" target="_blank" class="text-green-600 text-2xl hover:scale-110 transition hidden sm:block">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <!-- زر الهامبرغر للهاتف -->
+                <button onclick="toggleMobileMenu()" class="lg:hidden text-slate-700 focus:outline-none text-xl px-1">
+                    <i id="menu-icon" class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- القائمة المنسدلة للهاتف (تبدأ مخفية) -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-slate-900 text-white border-t border-slate-800 px-6 py-4 space-y-3 font-medium">
+            <a href="#home" onclick="toggleMobileMenu()" id="m-lnk-home" class="block text-yellow-400 py-1">الرئيسية</a>
+            <a href="#about" onclick="toggleMobileMenu()" id="m-lnk-about" class="block text-gray-300 hover:text-white py-1">من نحن ورؤيتنا</a>
+            <a href="#services" onclick="toggleMobileMenu()" id="m-lnk-services" class="block text-gray-300 hover:text-white py-1">خدماتنا</a>
+            <a href="#portfolio" onclick="toggleMobileMenu()" id="m-lnk-portfolio" class="block text-gray-300 hover:text-white py-1">أعمالنا</a>
+            <a href="#contact" onclick="toggleMobileMenu()" id="m-lnk-contact" class="block text-gray-300 hover:text-white py-1">تواصل معنا</a>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي (Hero Section) -->
+    <section id="home" class="bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 text-white py-20 md:py-28 px-4 text-center md:text-right relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="container mx-auto max-w-5xl relative z-10">
+            <span id="hero-tag" class="bg-blue-800 text-blue-200 text-xs font-bold px-3 py-1 rounded-full border border-blue-700 inline-block mb-4">
+                <i class="fas fa-shield-alt ml-1 mr-1"></i> مقاول كهربائي معتمد في صلالة
+            </span>
+            <h1 class="text-3xl md:text-5xl font-black leading-tight">
+                FAJAR OMAN <br class="sm:hidden"> <span class="text-yellow-400" id="hero-title">للتجارة والمقاولات</span>
+            </h1>
+            <p class="mt-4 text-lg md:text-xl text-gray-300 italic font-light border-r-4 md:border-r-4 border-yellow-400 pr-3 inline-block" id="hero-slogan">
+                "Powering Progress with Precision and Safety"
+            </p>
+            <p class="mt-6 text-sm md:text-base text-gray-400 max-w-2xl mx-auto md:mx-0 leading-relaxed" id="hero-desc">
+                نحن في شركة فجر عمان ملتزمون بتقديم حلول وخدمات مقاولات كهربائية دقيقة وآمنة تتوافق مع أعلى المعايير الهندسية ومعايير السلامة المعتمدة.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-4 justify-center md:justify-start">
+                <a href="#contact" id="hero-btn-primary" class="bg-yellow-500 hover:bg-yellow-600 text-blue-950 font-bold px-6 py-3 rounded-lg text-sm md:text-base transition shadow-md w-full sm:w-auto">اطلب الخدمة الآن</a>
+                <a href="#portfolio" id="hero-btn-secondary" class="border border-gray-500 hover:bg-white/10 font-medium px-6 py-3 rounded-lg text-sm md:text-base transition w-full sm:w-auto">استكشف أعمالنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم من نحن والرؤية والرسالة (About & Vision) -->
+    <section id="about" class="py-16 md:py-24 bg-white px-4">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-12">
+                <h2 id="about-heading" class="text-2xl md:text-3xl font-extrabold text-slate-900">الملف التعريفي والروية</h2>
+                <div class="h-1 w-16 bg-yellow-500 mx-auto mt-3"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 items-stretch">
+                <!-- الرؤية -->
+                <div class="p-6 md:p-8 bg-slate-900 text-white rounded-2xl shadow-sm flex flex-col justify-between border-b-4 border-yellow-500">
+                    <div>
+                        <div class="w-12 h-12 bg-slate-800 text-yellow-400 rounded-xl flex items-center justify-center text-xl mb-4">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3 id="vision-title" class="text-xl font-bold mb-3">رؤيتنا | Our Vision</h3>
+                        <p id="vision-desc" class="text-gray-300 text-sm md:text-base leading-relaxed">
+                            أن نكون المقاول الكهربائي الرائد والأكثر موثوقية في سلطنة عُمان، من خلال دمج الدقة الهندسية والابتكار التكنولوجي لضمان توفير طاقة مستدامة وآمنة تدعم البنية التحتية المتنامية في محافظة ظفار وكافة أرجاء السلطنة.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- الرسالة والقيم -->
+                <div class="p-6 md:p-8 bg-slate-50 border border-slate-200/80 rounded-2xl flex flex-col justify-between border-b-4 border-blue-900">
+                    <div>
+                        <div class="w-12 h-12 bg-blue-50 text-blue-900 rounded-xl flex items-center justify-center text-xl mb-4">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3 id="mission-title" class="text-xl font-bold text-slate-900 mb-3">رسالتنا | Our Mission</h3>
+                        <p id="mission-desc" class="text-gray-600 text-sm md:text-base leading-relaxed">
+                            تلبية تطلعات عملائنا في قطاعات المقاولات الكهربائية وتمديد الشبكات عبر الالتزام الصارم بقواعد الأمان الدولية والمحلية، وتسليم كافة المشاريع بدقة متناهية وفي الوقت المحدد، متمسكين بشعارنا الأساسي في العمل: الدقة والسلامة أولاً.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الخدمات الرسمي (Our Services) -->
+    <section id="services" class="py-16 bg-slate-50 px-4">
+        <div class="container mx-auto max-w-5xl">
+            <div class="text-center mb-12">
+                <h2 id="services-heading" class="text-2xl md:text-3xl font-extrabold text-slate-900">خدماتنا المعتمدة</h2>
+                <p id="services-sub" class="text-gray-500 text-sm mt-2">نطاق العمل الرسمي المعتمد لشركة فجر عمان للتجارة والمقاولات</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 gap-6 mt-8">
+                <!-- الخدمة 1 -->
+                <div class="p-6 bg-white rounded-xl border border-slate-200 shadow-sm text-right group">
+                    <div class="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center mb-4 text-blue-900"><i class="fas fa-bolt"></i></div>
+                    <h3 id="s1-t" class="text-base font-bold text-slate-900 mb-1">1. تمديدات خطوط الجهد المنخفض 415 فولت</h3>
+                    <p class="text-[11px] text-blue-600 font-semibold mb-2">415V L.T. Line Extensions</p>
+                    <p id="s1-d" class="text-gray-600 text-xs md:text-sm leading-relaxed">تنفيذ وتمديد خطوط وموصلات الشبكات ذات الجهد المنخفض بكفاءة وأمان فني تام.</p>
+                </div>
+                <!-- الخدمة 2 -->
+                <div class="p-6 bg-white rounded-xl border border-slate-200 shadow-sm text-right group">
+                    <div class="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center mb-4 text-blue-900"><i class="fas fa-building"></i></div>
